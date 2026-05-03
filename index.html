@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee & Project Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" id="sidebar">
+        <button class="sidebar__toggle" id="sidebarToggle">☰</button>
+
+        <h1 class="sidebar__title">Period</h1>
+
+        <label>
+          Month
+          <select id="monthSelect"></select>
+        </label>
+
+        <label>
+          Year
+          <select id="yearSelect"></select>
+        </label>
+
+        <nav class="nav">
+          <button class="nav__btn active" data-view="projects">Projects</button>
+          <button class="nav__btn" data-view="employees">Employees</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main__header">
+          <h2 id="pageTitle">Projects</h2>
+
+          <div class="header-actions">
+            <button id="addBtn">+ Add Project</button>
+            <button id="seedBtnHeader">Seed Data</button>
+          </div>
+        </header>
+
+        <div id="filters"></div>
+        <section id="content"></section>
+      </main>
+    </div>
+
+    <div id="modalRoot"></div>
+  </body>
+</html>
